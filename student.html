@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container student-box">
+      <h1>Student Form</h1>
+
+      <form id="studentForm" autocomplete="off">
+        <div class="input-group">
+          <label for="studentName">Student Name</label>
+          <input
+            type="text"
+            id="studentName"
+            placeholder="e.g. Hosam"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="age">Age</label>
+          <input
+            type="number"
+            id="age"
+            min="0"
+            placeholder="e.g. 29"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="grades">Grades (comma separated)</label>
+          <input
+            type="text"
+            id="grades"
+            placeholder="e.g. 80, 70, 90"
+            required
+          />
+        </div>
+
+        <button type="button" class="btn" id="addBtn">Add Student</button>
+      </form>
+
+      <div id="studentsList" class="result" style="margin-top: 30px"></div>
+    </div>
+
+    <script src="student.js"></script>
+  </body>
+</html>
